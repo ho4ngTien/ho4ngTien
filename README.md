@@ -152,14 +152,16 @@ I’m passionate about:
   <summary><strong><a href="https://github.com/ho4ngTien/CRM-Knowledge-and-Policy-Assistant">🤖 CRM Knowledge & Policy Assistant</a></strong></summary>
   <br/>
 
-  > An internal Vietnamese-language assistant that helps employees find reliable answers about CRM processes and company policies.
+  > An internal Vietnamese-language AI assistant that helps employees quickly find accurate, citation-backed answers about CRM workflows and company policies.
 
   - **Role**: 👨‍💼 PM / Tech Lead
   - **Tech Stack**: FastAPI • Python • Next.js • TypeScript • PostgreSQL • pgvector • Redis • Celery • Docker Compose
   - **Key Features**:
-    - 📚 **Source-backed Answers**: Grounds guidance in relevant policy clauses.
-    - 🔎 **Policy Validation**: Checks policy scope and version before answering.
-    - 🧾 **Escalation & Extraction**: Extracts key details and flags missing or conflicting information for policy owners.
+    - 📚 **Source-backed Answers**: Grounds every response in relevant internal policy clauses with clear references.
+    - 🔎 **Policy Validation**: Verifies policy scope, effective period, and version before generating guidance.
+    - 🧾 **Escalation & Extraction**: Extracts structured details and flags missing or conflicting rules for policy owners.
+    - ⚙️ **Async Ingestion Pipeline**: Processes and indexes policy documents asynchronously with Celery, Redis, and pgvector.
+  - **Repo**: [ho4ngTien/CRM-Knowledge-and-Policy-Assistant](https://github.com/ho4ngTien/CRM-Knowledge-and-Policy-Assistant)
 </details>
 
 <br>
