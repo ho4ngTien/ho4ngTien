@@ -128,8 +128,9 @@ I’m passionate about:
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
     </td>
+  </tr>
   <tr>
-    <td valign="top" colspan="2">
+    <td valign="top" width="50%">
       <h4>🧑‍💻 More Languages</h4>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Golang" />
@@ -138,6 +139,13 @@ I’m passionate about:
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
       <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+    </td>
+    <td valign="top" width="50%">
+      <h4>🤖 AI & Agents</h4>
+      <img src="https://img.shields.io/badge/AI_Agents-6366F1?style=flat-square" alt="AI Agents" />
+      <img src="https://img.shields.io/badge/Agentic_Workflows-8B5CF6?style=flat-square" alt="Agentic Workflows" />
+      <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP" />
+      <img src="https://img.shields.io/badge/Prompt_Engineering-0EA5E9?style=flat-square" alt="Prompt Engineering" />
     </td>
   </tr>
 </table>
