@@ -137,7 +137,7 @@ What I build:
 
   > An internal Vietnamese-language AI assistant delivering citation-backed, policy-verified guidance for CRM workflows and company policies.
 
-  - **Role**: Lead / Primary Author (320 / 405 commits across a 6-person team)
+  - **Role**: Lead
   - **Tech Stack**: Python 3.12 • FastAPI • PostgreSQL 16 (pgvector, unaccent, pg_trgm) • Redis 7 • Celery 5.4 • ONNX E5 + BM25+ • Next.js 15 • React 19 • TypeScript • Nginx • Docker Compose • GitHub Actions
   - **Key Engineering Highlights**:
     - 🏛️ **FastAPI Modular Monolith**: 6 bounded contexts + `ai_gateway` exposing 56 versioned `/api/v1/*` endpoints.
@@ -150,28 +150,12 @@ What I build:
 <br>
 
 <details>
-  <summary><strong><a href="https://github.com/ho4ngTien/School-Management-System">🏫 School Management System</a></strong> — <em>Owner / Sole Author</em></summary>
-  <br/>
-
-  > Full-stack school management platform built as a strict Modular Monolith with architectural boundary tests.
-
-  - **Role**: Owner / Sole Author (145 commits)
-  - **Tech Stack**: Java 21 • Spring Boot 3.4 • ArchUnit • React • TypeScript • Vite • PostgreSQL • Docker
-  - **Key Engineering Highlights**:
-    - 🧱 **Modular Monolith Boundaries**: Enforced module isolation with ArchUnit rules.
-    - 🔄 **End-to-End Full Stack**: Typed React + Vite frontend integrated with Spring Boot REST APIs and PostgreSQL.
-  - **Repo**: [ho4ngTien/School-Management-System](https://github.com/ho4ngTien/School-Management-System)
-</details>
-
-<br>
-
-<details>
   <summary><strong><a href="https://github.com/longtq2501/Flood-Rescue-Coordination-and-Relief-Management-System">🌊 Flood Rescue Coordination & Relief Management System</a></strong> — <em>Contributor</em></summary>
   <br/>
 
   > A microservices platform for coordinating flood rescue requests, team dispatch, live tracking, and relief operations.
 
-  - **Role**: Contributor (6-person team, 9 commits) — Resource Services and UI components
+  - **Role**: Contributor (6-person team) — Resource Services and UI components
   - **Tech Stack**: Java Spring Boot • Next.js • TypeScript • RabbitMQ • Docker • GitHub Actions • PostgreSQL
   - **Key Features**: Rescue coordination, SSE live updates, relief warehouse management, and RabbitMQ async messaging.
   - **Repo**: [longtq2501/Flood-Rescue-Coordination-and-Relief-Management-System](https://github.com/longtq2501/Flood-Rescue-Coordination-and-Relief-Management-System)
@@ -180,10 +164,8 @@ What I build:
 <br>
 
 <details>
-  <summary><strong><a href="https://ho4ng-tien.vercel.app">🌐 Personal Portfolio & Autonomous Evidence Builder</a></strong> — <em>Owner</em></summary>
+  <summary><strong><a href="https://ho4ng-tien.vercel.app">🌐 Personal Portfolio </a></strong> — <em>Owner</em></summary>
   <br/>
-
-  > Evidence-first personal portfolio website paired with a local FastAPI + SQLite ingestion, claim-audit, and human-approval pipeline.
 
   - **Tech Stack**: React 19 • TypeScript • Vite 5 • Astryx Design System • Framer Motion • Python • FastAPI • SQLite • Vercel
   - **Live**: [ho4ng-tien.vercel.app](https://ho4ng-tien.vercel.app) • **Repo**: [ho4ngTien/MY-PORTFOLIO](https://github.com/ho4ngTien/MY-PORTFOLIO)
