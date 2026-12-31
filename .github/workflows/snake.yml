@@ -4,29 +4,29 @@ on:
   # GitHub Actions uses UTC; 16:59 UTC is 23:59 in Vietnam (UTC+7).
   schedule:
     - cron: "59 16 * * *"
-  
+
   # allows to manually run the job at any time
   workflow_dispatch:
 
 jobs:
   generate:
-    permissions: 
+    permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    
+
     steps:
-      # generates a game of snake from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
+      # generates a monochrome game of snake from a github user contributions graph
       - name: generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-          
+            dist/github-contribution-grid-snake.svg?color_snake=#09090b&color_dots=#f4f4f5,#d4d4d8,#a1a1aa,#52525b,#09090b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#fafafa&color_dots=#161b22,#27272a,#52525b,#a1a1aa,#fafafa
+
       # push the content of <build_dir> to a branch
-      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
+      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file>
       - name: push github-contribution-grid-snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
