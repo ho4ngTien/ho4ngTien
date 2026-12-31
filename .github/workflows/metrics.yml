@@ -1,4 +1,4 @@
-name: Update GitHub metrics
+name: Update GitHub telemetry
 
 on:
   schedule:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  update-metrics:
+  update-telemetry:
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -15,34 +15,19 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Generate activity graphs
+      - name: Generate monochrome telemetry SVGs
         run: python3 .github/scripts/generate-activity-graph.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Refresh streak cards
-        run: |
-          curl -fsSL "https://streak-stats.demolab.com/?user=ho4ngTien&theme=github&border_radius=10&hide_border=true" -o assets/readme/streak-light.svg
-          curl -fsSL "https://streak-stats.demolab.com/?user=ho4ngTien&theme=tokyonight&border_radius=10&hide_border=true" -o assets/readme/streak-dark.svg
-
-      - name: Commit generated contribution cards
+      - name: Commit generated telemetry consoles
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/readme/activity-graph-light.svg assets/readme/activity-graph-dark.svg assets/readme/streak-light.svg assets/readme/streak-dark.svg
+          git add assets/readme/telemetry-light.svg assets/readme/telemetry-dark.svg
           if git diff --cached --quiet; then
-            echo "Contribution cards are already up to date."
+            echo "Telemetry consoles are already up to date."
           else
-            git commit -m "chore(readme): update contribution cards [skip ci]"
+            git commit -m "chore(readme): update monochrome telemetry [skip ci]"
             git push
           fi
-
-      - name: Generate metrics
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: ho4ngTien
-          filename: assets/readme/git-stats.svg
-          base: header, activity, repositories
-          plugin_languages: yes
-          committer_message: "chore: update GitHub metrics [skip ci]"
