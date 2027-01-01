@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="SYS-02 — FLOOD RESCUE &amp; RELIEF COORDINATION">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .title-text { font-size: 13px; font-weight: 700; letter-spacing: 0.9px; fill: #FAFAFA; }
+      .badge-text { font-size: 11px; font-weight: 700; letter-spacing: 1.2px; fill: #09090B; }
+      .role-text { font-size: 10px; font-weight: 600; letter-spacing: 0.7px; fill: #D4D4D8; }
+      .lane-tag { font-size: 9px; font-weight: 600; letter-spacing: 1.0px; fill: #8B949E; }
+      .node-title { font-size: 10.5px; font-weight: 700; letter-spacing: 0.35px; fill: #FAFAFA; }
+      .node-sub { font-size: 9px; font-weight: 500; letter-spacing: 0.2px; fill: #8B949E; }
+      .wire-tag { font-size: 8px; font-weight: 600; letter-spacing: 0.5px; fill: #D4D4D8; }
+      .footer-left { font-size: 10px; font-weight: 600; letter-spacing: 0.55px; fill: #D4D4D8; }
+      .footer-right { font-size: 10px; font-weight: 600; letter-spacing: 0.55px; fill: #FAFAFA; }
+      .node-box { fill: #161B22; stroke: #E4E4E7; stroke-width: 1.25; }
+      .node-box-dashed { fill: #161B22; stroke: #E4E4E7; stroke-width: 1.25; stroke-dasharray: 5 3; }
+      .wire-base { fill: none; stroke: #E4E4E7; stroke-width: 1.25; stroke-linecap: square; stroke-linejoin: miter; }
+      .wire-aux { fill: none; stroke: #8B949E; stroke-width: 1.15; stroke-dasharray: 3 3; }
+      .flow-pulse {
+        fill: none;
+        stroke: #FAFAFA;
+        stroke-width: 1.5;
+        stroke-dasharray: 6 18;
+        stroke-dashoffset: 48;
+        animation: blueprintFlow 2.6s linear infinite;
+      }
+      .flow-pulse-slow {
+        fill: none;
+        stroke: #FAFAFA;
+        stroke-width: 1.35;
+        stroke-dasharray: 5 22;
+        stroke-dashoffset: 54;
+        animation: blueprintFlowSlow 3.4s linear infinite;
+      }
+      @keyframes blueprintFlow {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes blueprintFlowSlow {
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-pulse, .flow-pulse-slow {
+          animation: none;
+          stroke-dasharray: none;
+          opacity: 0;
+        }
+      }
+    </style>
+    <pattern id="grid-flood-dark" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.85" fill="#30363D" opacity="0.65" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Canvas & Architectural 1px Frame -->
+  <rect x="0" y="0" width="1200" height="240" fill="#0D1117" />
+  <rect x="1" y="43" width="1198" height="155" fill="url(#grid-flood-dark)" />
+  <rect x="0.5" y="0.5" width="1199" height="239" fill="none" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Corner Registration Ticks -->
+  <path d="M 1 9 L 9 9 M 9 1 L 9 9 M 1191 9 L 1199 9 M 1191 1 L 1191 9 M 1 231 L 9 231 M 9 231 L 9 239 M 1191 231 L 1199 231 M 1191 231 L 1191 239" stroke="#21262D" stroke-width="1" fill="none" />
+
+  <!-- Top Spec Header Strip (y=0..42) -->
+  <line x1="1" y1="42.5" x2="1199" y2="42.5" stroke="#21262D" stroke-width="1" />
+  <rect x="18" y="10" width="68" height="22" fill="#FAFAFA" />
+  <text x="52" y="25" text-anchor="middle" class="mono badge-text">SYS-02</text>
+  <text x="100" y="26" class="sans title-text">FLOOD RESCUE &amp; RELIEF COORDINATION</text>
+  <text x="1180" y="25.5" text-anchor="end" class="mono role-text">ROLE: BACKEND &amp; UI (TEAM OF 6)  //  7 SPRING BOOT MICROSERVICES</text>
+
+  <!-- Schematic Lane Divider Hairline -->
+  <line x1="18" y1="121.5" x2="1182" y2="121.5" stroke="#21262D" stroke-width="1" stroke-dasharray="2 4" />
+
+  <!-- Lane Metadata Labels -->
+  <text x="18" y="54" class="mono lane-tag">LANE A // EVENT-DRIVEN SPRING BOOT MICROSERVICES (JAVA 21)</text>
+  <rect x="18" y="115" width="166" height="12" fill="#0D1117" />
+  <text x="18" y="124" class="mono lane-tag">LANE B // SSE &amp; PERSISTENCE</text>
+  <g class="arch-node">
+    <rect x="18" y="60" width="198" height="42" rx="1" class="node-box" />
+    <rect x="18" y="60" width="4" height="42" fill="#E4E4E7" />
+    <text x="210" y="70" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">01</text>
+    <text x="117.0" y="81" text-anchor="middle" class="mono node-title">NEXT.JS 15 + LEAFLET</text>
+    <text x="117.0" y="95" text-anchor="middle" class="mono node-sub">5-Role UI · Live GPS Map</text>
+  </g>
+  <g class="arch-node">
+    <rect x="241" y="60" width="208" height="42" rx="1" class="node-box" />
+    <line x1="241" y1="63" x2="249" y2="63" stroke="#8B949E" stroke-width="1" />
+    <text x="443" y="70" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">02</text>
+    <text x="345.0" y="81" text-anchor="middle" class="mono node-title">SPRING CLOUD GATEWAY</text>
+    <text x="345.0" y="95" text-anchor="middle" class="mono node-sub">:8080 · JWT · Route Proxy</text>
+  </g>
+  <g class="arch-node">
+    <rect x="474" y="60" width="236" height="42" rx="1" class="node-box" />
+    <line x1="474" y1="63" x2="482" y2="63" stroke="#8B949E" stroke-width="1" />
+    <text x="704" y="70" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">03</text>
+    <text x="592.0" y="81" text-anchor="middle" class="mono node-title">CORE SERVICES (:8081-84)</text>
+    <text x="592.0" y="95" text-anchor="middle" class="mono node-sub">Auth · Req · Dispatch · Resource</text>
+  </g>
+  <g class="arch-node">
+    <rect x="735" y="60" width="214" height="42" rx="1" class="node-box-dashed" />
+    <line x1="735" y1="63" x2="743" y2="63" stroke="#8B949E" stroke-width="1" />
+    <text x="943" y="70" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">04</text>
+    <text x="842.0" y="81" text-anchor="middle" class="mono node-title">RABBITMQ (rescue.events)</text>
+    <text x="842.0" y="95" text-anchor="middle" class="mono node-sub">Topic Exchange · DLQ</text>
+  </g>
+  <g class="arch-node">
+    <rect x="974" y="60" width="208" height="42" rx="1" class="node-box" />
+    <rect x="974" y="60" width="4" height="42" fill="#E4E4E7" />
+    <text x="1176" y="70" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">05</text>
+    <text x="1078.0" y="81" text-anchor="middle" class="mono node-title">NOTIFICATION &amp; REPORT</text>
+    <text x="1078.0" y="95" text-anchor="middle" class="mono node-sub">:8085 SSE · :8086 Analytics</text>
+  </g>
+  <g>
+    <path d="M 216.0 81.0 L 234.7 81.0" class="wire-base" />
+    <path d="M 216.0 81.0 L 234.7 81.0" class="flow-pulse" />
+    <circle cx="216.0" cy="81.0" r="2.1" fill="#0D1117" stroke="#E4E4E7" stroke-width="1.2" />
+    <polygon points="240.0,81.0 234.2,77.6 234.2,84.4" fill="#E4E4E7" />
+  </g>
+  <g>
+    <path d="M 449.0 81.0 L 467.7 81.0" class="wire-base" />
+    <path d="M 449.0 81.0 L 467.7 81.0" class="flow-pulse" />
+    <circle cx="449.0" cy="81.0" r="2.1" fill="#0D1117" stroke="#E4E4E7" stroke-width="1.2" />
+    <polygon points="473.0,81.0 467.2,77.6 467.2,84.4" fill="#E4E4E7" />
+  </g>
+  <g>
+    <path d="M 710.0 81.0 L 728.7 81.0" class="wire-base" />
+    <path d="M 710.0 81.0 L 728.7 81.0" class="flow-pulse" />
+    <circle cx="710.0" cy="81.0" r="2.1" fill="#0D1117" stroke="#E4E4E7" stroke-width="1.2" />
+    <polygon points="734.0,81.0 728.2,77.6 728.2,84.4" fill="#E4E4E7" />
+  </g>
+  <g>
+    <path d="M 949.0 81.0 L 967.7 81.0" class="wire-base" />
+    <path d="M 949.0 81.0 L 967.7 81.0" class="flow-pulse" />
+    <circle cx="949.0" cy="81.0" r="2.1" fill="#0D1117" stroke="#E4E4E7" stroke-width="1.2" />
+    <polygon points="973.0,81.0 967.2,77.6 967.2,84.4" fill="#E4E4E7" />
+  </g>
+  <g class="arch-node">
+    <rect x="178" y="134" width="228" height="42" rx="1" class="node-box" />
+    <line x1="178" y1="137" x2="186" y2="137" stroke="#8B949E" stroke-width="1" />
+    <text x="400" y="144" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">RT</text>
+    <text x="292.0" y="155" text-anchor="middle" class="mono node-title">SSE &amp; WEBSOCKET STREAM</text>
+    <text x="292.0" y="169" text-anchor="middle" class="mono node-sub">Live Alerts · 10s Team GPS</text>
+  </g>
+  <g class="arch-node">
+    <rect x="436" y="134" width="232" height="42" rx="1" class="node-box" />
+    <line x1="436" y1="137" x2="444" y2="137" stroke="#8B949E" stroke-width="1" />
+    <text x="662" y="144" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">IN</text>
+    <text x="552.0" y="155" text-anchor="middle" class="mono node-title">REDIS 7 · MINIO · ZIPKIN</text>
+    <text x="552.0" y="169" text-anchor="middle" class="mono node-sub">Cache · Rescue Photos · Trace</text>
+  </g>
+  <g class="arch-node">
+    <rect x="698" y="134" width="240" height="42" rx="1" class="node-box" />
+    <line x1="698" y1="137" x2="706" y2="137" stroke="#8B949E" stroke-width="1" />
+    <text x="932" y="144" text-anchor="end" font-size="7.5" fill="#8B949E" class="mono node-code">DB</text>
+    <text x="818.0" y="155" text-anchor="middle" class="mono node-title">MYSQL 8.0 (6 SCHEMAS)</text>
+    <text x="818.0" y="169" text-anchor="middle" class="mono node-sub">Flyway · DB-per-Service</text>
+  </g>
+  <g>
+    <line x1="442.0" y1="108.4" x2="442.0" y2="127.6" class="wire-base" />
+    <polygon points="442.0,103.0 438.8,108.4 445.2,108.4" fill="#E4E4E7" />
+    <polygon points="442.0,133.0 438.8,127.6 445.2,127.6" fill="#E4E4E7" />
+  </g>
+  <g>
+    <line x1="562.0" y1="108.4" x2="562.0" y2="127.6" class="wire-base" />
+    <polygon points="562.0,103.0 558.8,108.4 565.2,108.4" fill="#E4E4E7" />
+    <polygon points="562.0,133.0 558.8,127.6 565.2,127.6" fill="#E4E4E7" />
+  </g>
+  <rect x="449" y="112" width="106" height="12" fill="#0D1117" />
+  <text x="502" y="121" text-anchor="middle" class="mono wire-tag">CACHE · S3 · TRACE</text>
+  <g>
+    <line x1="704.0" y1="108.4" x2="704.0" y2="127.6" class="wire-base" />
+    <polygon points="704.0,103.0 700.8,108.4 707.2,108.4" fill="#E4E4E7" />
+    <polygon points="704.0,133.0 700.8,127.6 707.2,127.6" fill="#E4E4E7" />
+  </g>
+  <rect x="711" y="112" width="76" height="12" fill="#0D1117" />
+  <text x="749" y="121" text-anchor="middle" class="mono wire-tag">6 FLYWAY DBS</text>
+  <g>
+    <path d="M 944.0 155.0 L 1048.0 155.0 L 1048.0 108.0" class="wire-base" />
+    <polygon points="938.5,155.0 944.3,151.7 944.3,158.3" fill="#E4E4E7" />
+    <polygon points="1048.0,102.5 1044.7,108.3 1051.3,108.3" fill="#E4E4E7" />
+    <rect x="955" y="148" width="78" height="12" fill="#0D1117" />
+    <text x="994" y="157" text-anchor="middle" class="mono wire-tag">ALERT &amp; SNAP</text>
+  </g>
+  <g>
+    <path d="M 1136.0 102.0 L 1136.0 188.0 L 292.0 188.0 L 292.0 182.0" class="wire-base" />
+    <path d="M 1136.0 102.0 L 1136.0 188.0 L 292.0 188.0 L 292.0 182.0" class="flow-pulse-slow" />
+    <circle cx="1136.0" cy="102.0" r="2.1" fill="#0D1117" stroke="#E4E4E7" stroke-width="1.2" />
+    <polygon points="292.0,176.5 288.7,182.3 295.3,182.3" fill="#E4E4E7" />
+    <rect x="652" y="182" width="84" height="11" fill="#0D1117" />
+    <text x="694" y="190.5" text-anchor="middle" class="mono wire-tag">PUSH EVENTS</text>
+  </g>
+  <g>
+    <path d="M 178.0 155.0 L 96.0 155.0 L 96.0 108.0" class="wire-base" />
+    <path d="M 178.0 155.0 L 96.0 155.0 L 96.0 108.0" class="flow-pulse" />
+    <circle cx="178.0" cy="155.0" r="2.1" fill="#0D1117" stroke="#E4E4E7" stroke-width="1.2" />
+    <polygon points="96.0,102.5 92.7,108.3 99.3,108.3" fill="#E4E4E7" />
+    <rect x="105" y="148" width="62" height="12" fill="#0D1117" />
+    <text x="136" y="157" text-anchor="middle" class="mono wire-tag">LIVE SSE</text>
+  </g>
+
+  <!-- Bottom Spec Footer Strip (y=198..239) -->
+  <line x1="1" y1="198.5" x2="1199" y2="198.5" stroke="#21262D" stroke-width="1" />
+  <rect x="18" y="215" width="5" height="8" fill="#E4E4E7" />
+  <text x="31" y="223" class="mono footer-left">DB-PER-SERVICE (6 MYSQL) · RABBITMQ TOPIC/DLQ · LIVE GPS &amp; SSE</text>
+  <text x="1180" y="223" text-anchor="end" class="mono footer-right">JAVA 21 · SPRING CLOUD · MYSQL 8 · RABBITMQ · REDIS · MINIO</text>
+</svg>
