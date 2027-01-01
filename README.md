@@ -41,3 +41,21 @@ Backend & Applied AI/RAG Engineer and Information Technology student at **Ho Chi
 | **`02 · DATA, QUEUES & STORAGE`** | `PostgreSQL 16` · `pgvector` · `MySQL 8` · `Redis 7` · `Celery` · `RabbitMQ` · `MinIO` |
 | **`03 · SYSTEMS & APPLIED AI`** | `Modular Monoliths` · `Microservices` · `Constrained RAG` · `ONNX Runtime` · `BM25+ / Hybrid Search` · `RBAC / JWT` |
 | **`04 · DELIVERY & INTERFACE`** | `Docker` · `Nginx` · `GitHub Actions` · `Flyway` · `Next.js 15 / React 19` · `Linux` |
+
+---
+
+### 03 // TELEMETRY & CONTRIBUTION CADENCE
+
+<p>
+  <img src="assets/readme/telemetry-light.svg#gh-light-mode-only" width="100%" alt="GitHub Engineering Telemetry & Activity Metrics" />
+  <img src="assets/readme/telemetry-dark.svg#gh-dark-mode-only" width="100%" alt="GitHub Engineering Telemetry & Activity Metrics" />
+</p>
+
+<p>
+  <img src="https://raw.githubusercontent.com/ho4ngTien/ho4ngTien/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="Contribution Cadence Matrix" />
+  <img src="https://raw.githubusercontent.com/ho4ngTien/ho4ngTien/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="Contribution Cadence Matrix" />
+</p>
+
+---
+
+`HO4NGTIEN // BACKEND SYSTEMS PROFILE` · `HO CHI MINH CITY, VN` · `AUTOMATED DAILY TELEMETRY`
