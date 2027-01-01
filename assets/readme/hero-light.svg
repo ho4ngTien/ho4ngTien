@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="hero-light-title hero-light-desc">
+  <title id="hero-light-title">HOÀNG TIẾN — Backend Engineer</title>
+  <desc id="hero-light-desc">Monochrome Swiss Brutalist architectural blueprint poster hero for Hoàng Tiến, Backend Engineer specializing in distributed systems and data.</desc>
+  <defs>
+    <style>
+      .hl-sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      }
+      .hl-mono {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      @keyframes hlBeaconPulse {
+        0%, 100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.25;
+          transform: scale(0.82);
+        }
+      }
+      @keyframes hlBeaconHalo {
+        0%, 100% {
+          opacity: 0.34;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.06;
+          transform: scale(1.48);
+        }
+      }
+      @keyframes hlDividerScan {
+        0%, 100% {
+          transform: translateY(0px);
+          opacity: 0.28;
+        }
+        50% {
+          transform: translateY(194px);
+          opacity: 0.95;
+        }
+      }
+      .hl-beacon-core {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: hlBeaconPulse 2.4s ease-in-out infinite;
+      }
+      .hl-beacon-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: hlBeaconHalo 2.4s ease-in-out infinite;
+      }
+      .hl-scan-tick {
+        animation: hlDividerScan 6.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hl-beacon-core,
+        .hl-beacon-ring,
+        .hl-scan-tick {
+          animation: none;
+        }
+      }
+    </style>
+    <pattern id="ruler-mm-light" x="1" y="0" width="50" height="14" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="14" x2="0" y2="5" stroke="#71717A" stroke-width="1"/>
+      <line x1="5" y1="14" x2="5" y2="11" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="10" y1="14" x2="10" y2="10" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="15" y1="14" x2="15" y2="11" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="20" y1="14" x2="20" y2="10" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="25" y1="14" x2="25" y2="8" stroke="#71717A" stroke-width="1" stroke-opacity="0.55"/>
+      <line x1="30" y1="14" x2="30" y2="10" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="35" y1="14" x2="35" y2="11" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="40" y1="14" x2="40" y2="10" stroke="#E4E4E7" stroke-width="1"/>
+      <line x1="45" y1="14" x2="45" y2="11" stroke="#E4E4E7" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect x="0" y="0" width="1200" height="300" fill="#FFFFFF"/>
+
+  <!-- Subtle Architectural Surface Zones -->
+  <rect x="1" y="1" width="1198" height="43" fill="#FAFAFA"/>
+  <rect x="780" y="44" width="419" height="241" fill="#FAFAFA"/>
+  <rect x="1" y="285" width="1198" height="14" fill="#FAFAFA"/>
+
+  <!-- Subtle Internal Vertical Column Guide Hairlines -->
+  <g stroke="#E4E4E7" stroke-width="1" stroke-opacity="0.6">
+    <line x1="44" y1="44" x2="44" y2="285"/>
+    <line x1="288" y1="44" x2="288" y2="285" stroke-dasharray="2 4"/>
+    <line x1="534" y1="44" x2="534" y2="285" stroke-dasharray="2 4"/>
+    <line x1="800" y1="44" x2="800" y2="285" stroke-opacity="0.45"/>
+    <line x1="1156" y1="44" x2="1156" y2="285"/>
+  </g>
+
+  <!-- Primary Structural Dividers -->
+  <line x1="1" y1="44" x2="1199" y2="44" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="780" y1="44" x2="780" y2="285" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="1" y1="285" x2="1199" y2="285" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Right Spec Block Horizontal Row Dividers -->
+  <line x1="780" y1="124" x2="1199" y2="124" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="780" y1="204" x2="1199" y2="204" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Millimeter Ruler Strip Along Bottom Border -->
+  <rect x="1" y="285" width="1198" height="14" fill="url(#ruler-mm-light)"/>
+  <g class="hl-mono" font-size="9" font-weight="500" letter-spacing="1.2" fill="#71717A">
+    <text x="56" y="294">0050</text>
+    <text x="306" y="294">0300</text>
+    <text x="556" y="294">0550</text>
+    <text x="806" y="294">0800</text>
+    <text x="1056" y="294">1050</text>
+  </g>
+
+  <!-- Architectural 1px Outer Frame -->
+  <rect x="1" y="1" width="1198" height="298" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Strong Swiss Corner L-Brackets & Intersection Registration Crosshairs (+) -->
+  <g stroke="#09090B" stroke-width="1.5" fill="none">
+    <path d="M 1 15 L 1 1 L 15 1"/>
+    <path d="M 1185 1 L 1199 1 L 1199 15"/>
+    <path d="M 1 285 L 1 299 L 15 299"/>
+    <path d="M 1185 299 L 1199 299 L 1199 285"/>
+  </g>
+  <g stroke="#09090B" stroke-width="1">
+    <!-- Outer corner registration crosshairs (+) -->
+    <line x1="14" y1="22" x2="22" y2="22"/>
+    <line x1="18" y1="18" x2="18" y2="26"/>
+    <line x1="1178" y1="22" x2="1186" y2="22"/>
+    <line x1="1182" y1="18" x2="1182" y2="26"/>
+    <!-- Structural grid intersection crosshairs (+) -->
+    <line x1="40" y1="44" x2="48" y2="44"/>
+    <line x1="44" y1="40" x2="44" y2="48"/>
+    <line x1="776" y1="44" x2="784" y2="44"/>
+    <line x1="780" y1="40" x2="780" y2="48"/>
+    <line x1="1152" y1="44" x2="1160" y2="44"/>
+    <line x1="1156" y1="40" x2="1156" y2="48"/>
+    <line x1="40" y1="285" x2="48" y2="285"/>
+    <line x1="44" y1="281" x2="44" y2="289"/>
+    <line x1="776" y1="285" x2="784" y2="285"/>
+    <line x1="780" y1="281" x2="780" y2="289"/>
+    <line x1="1152" y1="285" x2="1160" y2="285"/>
+    <line x1="1156" y1="281" x2="1156" y2="289"/>
+  </g>
+
+  <!-- Surgical Micro-Motion: Monochrome Scan Tick on Main Vertical Divider (x=780) -->
+  <g class="hl-scan-tick">
+    <rect x="779" y="55" width="2" height="24" fill="#09090B"/>
+    <line x1="776" y1="67" x2="784" y2="67" stroke="#09090B" stroke-width="1"/>
+  </g>
+
+  <!-- 2. Top Telemetry Bar (y=1..44) -->
+  <rect x="44" y="17" width="6" height="10" fill="#09090B"/>
+  <text x="58" y="26" class="hl-mono" font-size="11" font-weight="600" letter-spacing="2" fill="#09090B">SYS.PROFILE // HO4NGTIEN — REV.2027</text>
+
+  <!-- Right Status Beacon & Telemetry Coordinates -->
+  <g transform="translate(716, 22)">
+    <circle cx="0" cy="0" r="5.5" fill="none" stroke="#09090B" stroke-width="1" class="hl-beacon-ring"/>
+    <circle cx="0" cy="0" r="2.8" fill="#09090B" class="hl-beacon-core"/>
+  </g>
+  <text x="730" y="26" class="hl-mono" font-size="11" font-weight="500" letter-spacing="1.5" fill="#3F3F46">AVAILABLE FOR HIRE  ·  SGN 10.7769°N 106.7009°E  ·  UTC+7</text>
+
+  <!-- 3. Left Main Poster Block (x=44..770) -->
+  <line x1="44" y1="78" x2="62" y2="78" stroke="#09090B" stroke-width="1.5"/>
+  <text x="70" y="82" class="hl-mono" font-size="11" font-weight="600" letter-spacing="2.2" fill="#71717A">00 // IDENTITY</text>
+  <text x="756" y="82" text-anchor="end" class="hl-mono" font-size="9" font-weight="500" letter-spacing="1.2" fill="#71717A">SPEC // A1:C3</text>
+
+  <!-- Massive Stark Display Headline with generous top clearance for Vietnamese diacritics (À, Ế) -->
+  <text x="44" y="182" class="hl-sans" font-size="78" font-weight="800" letter-spacing="-2" fill="#09090B">HOÀNG TIẾN</text>
+
+  <!-- High-Contrast Inverted Brutalist Slab (height=40, rx=0) -->
+  <rect x="44" y="210" width="536" height="40" rx="0" fill="#09090B"/>
+  <rect x="584" y="210" width="6" height="40" rx="0" fill="#09090B"/>
+  <text x="64" y="235" class="hl-mono" font-size="13" font-weight="700" letter-spacing="2" fill="#FFFFFF">BACKEND ENGINEER  //  DISTRIBUTED SYSTEMS &amp; DATA</text>
+
+  <!-- Subtle Right Architectural Scale Bracket in Left Block -->
+  <g stroke="#E4E4E7" stroke-width="1">
+    <line x1="604" y1="230" x2="756" y2="230"/>
+    <line x1="756" y1="224" x2="756" y2="236"/>
+  </g>
+
+  <!-- 4. Right Technical Specification Block (x=800..1156) -->
+  <!-- Row 1 (y=44..124) -->
+  <text x="800" y="75" class="hl-mono" font-size="10" font-weight="600" letter-spacing="2" fill="#71717A">ROLE TARGET</text>
+  <text x="1156" y="75" text-anchor="end" class="hl-mono" font-size="10" font-weight="600" letter-spacing="1.5" fill="#71717A">01</text>
+  <text x="800" y="103" class="hl-mono" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#09090B">INTERN / FRESHER BACKEND</text>
+
+  <!-- Row 2 (y=124..204) -->
+  <text x="800" y="155" class="hl-mono" font-size="10" font-weight="600" letter-spacing="2" fill="#71717A">INSTITUTION</text>
+  <text x="1156" y="155" text-anchor="end" class="hl-mono" font-size="10" font-weight="600" letter-spacing="1.5" fill="#71717A">02</text>
+  <text x="800" y="183" class="hl-mono" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#09090B">UTH — HCMC, VIETNAM</text>
+
+  <!-- Row 3 (y=204..285) -->
+  <text x="800" y="235" class="hl-mono" font-size="10" font-weight="600" letter-spacing="2" fill="#71717A">PRIMARY RUNTIME</text>
+  <text x="1156" y="235" text-anchor="end" class="hl-mono" font-size="10" font-weight="600" letter-spacing="1.5" fill="#71717A">03</text>
+  <text x="800" y="263" class="hl-mono" font-size="13.5" font-weight="700" letter-spacing="0.8" fill="#09090B">PYTHON · JAVA 21 · TS · SQL</text>
+</svg>
