@@ -30,3 +30,14 @@ Backend & Applied AI/RAG Engineer and Information Technology student at **Ho Chi
 
 **SYS-02 · [Flood Rescue Coordination & Relief Management System](https://github.com/longtq2501/Flood-Rescue-Coordination-and-Relief-Management-System)** — *Backend & UI Developer (Team of 6)*  
 7 Spring Boot (`Java 21`) microservices (`Spring Cloud Gateway`, `Auth`, `Request`, `Dispatch`, `Resource`, `Notification`, `Report`) backed by Database-per-Service `MySQL 8.0` (6 Flyway schemas), `RabbitMQ` (`rescue.events` topic exchange + DLQ), `Redis` + `MinIO`, interactive `Leaflet` GPS coordination map, and real-time `SSE` alerts. [**`REPOSITORY ↗`**](https://github.com/longtq2501/Flood-Rescue-Coordination-and-Relief-Management-System)
+
+---
+
+### 02 // TECHNICAL SPECIFICATION
+
+| DOMAIN | SPECIFICATION |
+| :--- | :--- |
+| **`01 · RUNTIME & APIS`** | `Python` · `FastAPI` · `Java 21` · `Spring Boot` · `Spring Cloud Gateway` · `TypeScript` |
+| **`02 · DATA, QUEUES & STORAGE`** | `PostgreSQL 16` · `pgvector` · `MySQL 8` · `Redis 7` · `Celery` · `RabbitMQ` · `MinIO` |
+| **`03 · SYSTEMS & APPLIED AI`** | `Modular Monoliths` · `Microservices` · `Constrained RAG` · `ONNX Runtime` · `BM25+ / Hybrid Search` · `RBAC / JWT` |
+| **`04 · DELIVERY & INTERFACE`** | `Docker` · `Nginx` · `GitHub Actions` · `Flyway` · `Next.js 15 / React 19` · `Linux` |
